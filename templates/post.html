@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+    <style>
+        body { font-family: "Microsoft JhengHei", sans-serif; margin: 40px; background-color: #fff; }
+        a { text-decoration: none; color: #007bff; }
+        a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <a href="{{ url_for('home') }}">← 回到首頁</a>
+    <h1>{{ post.title }}</h1>
+    <p><strong>作者：</strong>{{ post.author }}</p>
+    <hr>
+    <p>{{ post.content }}</p>
+</body>
+</html>
